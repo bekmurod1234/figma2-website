@@ -1,0 +1,92 @@
+.rasm1{
+    width: 150px;
+height: 35px;
+top: 15px;
+margin-left: 100px;
+margin-top: 15px;
+}
+nav{
+    display: flex;
+    width: 1440px;
+    height: 56px;
+}
+.asosiy{
+    display: flex;
+    height: 200px;
+    top: 20px;
+    gap: 40px;
+    font-size: 30px;
+    margin-left: 485px;
+    margin-top: -20px;
+}
+.button{
+    width: 101px;
+height: 34px;
+top: 11px;
+left: 1222px;
+gap: 10px;
+border: none;
+border-radius: 5px;
+padding-top: 5px;
+padding-right: 26px;
+padding-bottom: 5px;
+padding-left: 26px;
+background: linear-gradient(90deg, #EC008C 0%, #FC6767 100%);
+margin-top: 35px;
+margin-left: 50px;
+}
+.vv{
+    background-image: url(./image\ 109.svg);
+    width: 1440px;
+height: 590px;
+top: 56px;
+}
+.vb{
+    font-family: Roboto;
+font-weight: 700px;
+font-size: 52px;
+line-height: 64px;
+letter-spacing: 0%;
+text-transform: uppercase;
+margin-top: -360px;
+margin-left: 117px;
+color: white;
+}
+.vn{
+    font-family: Roboto;
+font-weight: 700px;
+font-size: 52px;
+line-height: 64px;
+letter-spacing: 0%;
+text-transform: uppercase;
+margin-top: 5px;
+margin-left: 117px;
+
+}
+.button1{
+       width: 190px;
+height: 40px;
+top: 496px;
+left: 117px;
+gap: 10px;
+border-radius: 5px;
+padding-top: 5px;
+padding-right: 26px;
+padding-bottom: 5px;
+padding-left: 26px;
+background: linear-gradient(90deg, #EC008C 0%, #FC6767 100%);
+margin-top: 50px;
+margin-left: 117px;
+}
+.button2{
+    width: 140px;
+height: 40px;
+top: 496px;
+left: 329px;
+gap: 10px;
+border-radius: 5px;
+padding-top: 5px;
+padding-right: 26px;
+padding-bottom: 5px;
+padding-left: 26px;
+}
